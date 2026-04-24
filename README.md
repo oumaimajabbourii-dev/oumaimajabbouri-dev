@@ -9,7 +9,7 @@
 ## 🛠 Skills
 - C programming
 - Basic algorithms
-- Python(beginner)
+- Python (beginner)
 - HTML / CSS (beginner)
 - Git & GitHub
 
@@ -24,3 +24,4 @@
 
 ## 📫 Contact
 - Email: oumaimajabbourii@gmail.com
+- Linkedin: https://www.linkedin.com/in/oumaima-jabbouri-97781131b
