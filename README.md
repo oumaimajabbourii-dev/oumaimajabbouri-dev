@@ -9,6 +9,8 @@
 ## 🛠 Skills
 - C programming
 - Basic algorithms
+- Python(beginner)
+- HTML / CSS (beginner)
 - Git & GitHub
 
 ---
